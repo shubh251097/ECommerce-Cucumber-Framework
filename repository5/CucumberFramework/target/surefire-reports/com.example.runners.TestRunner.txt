@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.example.runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 101.895 s <<< FAILURE! - in com.example.runners.TestRunner
+Verify Login functionality with invalid username and valid password(Login Feature)  Time elapsed: 16.95 s  <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'User is on login page' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("User is on login page")
+public void user_is_on_login_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
